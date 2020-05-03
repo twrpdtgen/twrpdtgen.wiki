@@ -2,6 +2,7 @@
 
 ### Install Repo, a Python tool by Google
 _Guide extracted from source.android.com_
+
 Make sure that you have a bin/ directory in your home directory and that it's included in your path:
 `mkdir ~/bin`
 `PATH=~/bin:$PATH`
