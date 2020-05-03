@@ -13,6 +13,7 @@ _Guide extracted from source.android.com_
 ### Clone minimal TWRP environment
 * Follow the instruction in this page
 `https://github.com/minimal-manifest-twrp/platform_manifest_twrp_omni`
+
 Remember to clone the correct version of TWRP based on what Android version your phone have!
 If you phone have Android 8.0, clone twrp-8.0 branch
 
