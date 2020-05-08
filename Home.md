@@ -18,6 +18,7 @@ Create a TWRP-compatible device tree only from a recovery.img
 -   Inherit more infos directly from the device with ADB (optional)
 -   Create ad-hoc recovery.fstab
 -   Add needed init.rc files
+-   A/B support (beta)
 -   Take cmdline automatically
 -   System-as-root support
 -   dt.img support (not appended DTBs)
@@ -30,7 +31,3 @@ Create a TWRP-compatible device tree only from a recovery.img
 -   Fill BoardConfig.mk without needing to inherit external makefiles (like TwrpBuilder does), making a standalone device tree
 -   Easily improveable with a text editor, w/o needing to know any programming language
 -   Create a ready-to-push git repo in device tree folder
-
-## TODO
-
--   A/B support
